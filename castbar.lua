@@ -29,6 +29,7 @@ if pfLocale ~= "enUS" and
    pfLocale ~= "frFR" and
    pfLocale ~= "deDE" and
    pfLocale ~= "zhCN" and
+   pfLocale ~= "ptBR" and
    pfLocale ~= "ruRU" then
    pfLocale = "enUS"
 end

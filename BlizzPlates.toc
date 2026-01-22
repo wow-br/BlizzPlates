@@ -2,12 +2,14 @@
 ## Title: |cff135cd3Blizzard|cffffffffPlates
 ## Author: Shagu, brotalnia
 ## Notes: Features from Shagu and Bonho's addons for the default Blizzard nameplates.
+## Notes-ptBR: Funcionalidades dos addons do Shagu e do Bonho para as placas de identificação padrão da Blizzard.
 ## Version: 3.0
 ## SavedVariables: pfNameplates_config
 castbar.lua
 env\locales_deDE.lua
 env\locales_enUS.lua
 env\locales_frFR.lua
+env\locales_ptBR.lua
 env\locales_ruRU.lua
 env\locales_zhCN.lua
 nameplates.lua
